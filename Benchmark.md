@@ -1,3 +1,4 @@
+<span style="font-family: 'Lucida Console';">foo</span>
 Benchmark generated using `openssl speed -evp streebog256`. Рекомендую указывать коммит, название процессора с частотой, нестандартные опции сборки.
 
 * Intel(R) Xeon(R) CPU           E5630  @ 2.53GHz
