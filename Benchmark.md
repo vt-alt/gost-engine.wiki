@@ -48,3 +48,10 @@
 | -march=elbrus-v4 (SIMD) | 2062.43k | 7049.86k | 19398.81k | 33803.95k | 42543.60k | 44675.17k |
 | -march=elbrus-v4 (ref) | 2423.90k | 8474.15k | 24303.10k | 45436.93k | 60874.75k | 62587.98k |
 
+---
+* **Intel Itanium Madison A1 (2004) @ 1600 MHz** | gcc version 4.6.3 (Debian 4.6.3-14)
+
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-|-|-|-|-|-|
+| (IA-64) | 1485.33k | 4772.62k | 11831.73k | 18792.65k | 22724.35k | 23081.59k |
+
