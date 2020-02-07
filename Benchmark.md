@@ -1,15 +1,14 @@
 ## Benchmark generated using `openssl speed -evp streebog256`
-Commit, cpu name with frequency, build options.
 
-### https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323
+https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323
 
 * **Intel(R) Xeon(R) CPU E5630  @ 2.53GHz** | gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-| -|-| -|-|-|
-| CFLAGS='-m32' (32-bit) | 1384.62k | 4540.25k | 10463.83k | 16137.90k | 19032.75k | 19283.97k |
-| CFLAGS='-m32 -march=pentium4' (32-bit+SIMD) | 1597.26k |    5245.21k |   12707.07k |   19215.36k |   22593.54k |  22877.53k |
-| CFLAGS='-mno-sse2' (x86_64+ref) | 4371.05k | 14894.81k | 35036.76k | 58416.47k | 71532.54k | 72602.97k |
+| -m32 (32-bit) | 1384.62k | 4540.25k | 10463.83k | 16137.90k | 19032.75k | 19283.97k |
+| -m32 -march=pentium4 (32-bit+SIMD) | 1597.26k |    5245.21k |   12707.07k |   19215.36k |   22593.54k |  22877.53k |
+| -mno-sse2 (x86_64+ref) | 4371.05k | 14894.81k | 35036.76k | 58416.47k | 71532.54k | 72602.97k |
 | default (x86_64+SIMD) | 4492.43k | 15205.72k | 38572.12k | 62451.71k | 76150.10k | 77316.10k |
 
 
