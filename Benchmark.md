@@ -1,3 +1,3 @@
 Welcome to the gost-engine wiki!
 
-|table | a | b | c |
+| table | a | b | c |
