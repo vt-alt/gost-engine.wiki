@@ -56,7 +56,7 @@
 | (IA-64) | 1485.33k | 4772.62k | 11831.73k | 18792.65k | 22724.35k | 23081.59k |
 
 ---
-* ** SiFive U54 @ 1 GHz** | gcc version 9.2.1 20190827 (ALT 9.2.1-alt3)
+* **SiFive U54 @ 1 GHz** | gcc version 9.2.1 20190827 (ALT 9.2.1-alt3)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
