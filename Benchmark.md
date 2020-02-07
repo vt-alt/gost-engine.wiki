@@ -38,4 +38,4 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
-| power8 (ppc64le) | 4113.77k | 13269.19k | 33505.07k | 53700.07k | 64651.26k | 66360.70k |
+| -mcpu=power8 (ppc64le) | 4113.77k | 13269.19k | 33505.07k | 53700.07k | 64651.26k | 66360.70k |
