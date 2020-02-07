@@ -2,8 +2,8 @@
 Commit, cpu name with frequency, build options.
 
 ### https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323
-  * Intel(R) Xeon(R) CPU E5630  @ 2.53GHz 
-    * gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1)
+
+* Intel(R) Xeon(R) CPU E5630  @ 2.53GHz | gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-| -|-| -|-|-|
@@ -12,4 +12,9 @@ Commit, cpu name with frequency, build options.
 | CFLAGS='-mno-sse2' (x86_64+ref) | 4371.05k | 14894.81k | 35036.76k | 58416.47k | 71532.54k | 72602.97k |
 | default (x86_64+SIMD) | 4492.43k | 15205.72k | 38572.12k | 62451.71k | 76150.10k | 77316.10k |
 
+* Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz | gcc version 8.3.1 20190311 (ALT Sisyphus 8.3.1-alt3)
 
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-| -|-| -|-|-|
+| CFLAGS='-mno-sse2' (x86_64+ref) | 7269.85k | 24854.91k | 61563.48k | 97622.70k | 118467.24k | 120356.86k |
+| default (x86_64+SIMD) | 7852.84k | 26992.17k | 67418.20k | 107479.72k | 130200.92k | 132377.26k |
