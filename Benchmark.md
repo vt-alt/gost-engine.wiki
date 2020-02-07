@@ -33,5 +33,9 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 |-|-|-|-|-|-|-|
 | -march=armv8-a (aarch64) | 1346.34k | 4313.71k | 10786.39k | 17237.67k | 20840.45k | 21124.44k |
 
+---
+* **POWER8E @ 4.322 GHz** | gcc version 9.2.1 20190827 (ALT Sisyphus 9.2.1-alt2)
 
-
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-|-|-|-|-|-|
+| power8 (ppc64le) | 4113.77k | 13269.19k | 33505.07k | 53700.07k | 64651.26k | 66360.70k |
