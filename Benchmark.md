@@ -10,8 +10,7 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 | -m32 -march=pentium4 (32-bit+SIMD) | 1597.26k |    5245.21k |   12707.07k |   19215.36k |   22593.54k |  22877.53k |
 | -mno-sse2 (x86_64+ref) | 4371.05k | 14894.81k | 35036.76k | 58416.47k | 71532.54k | 72602.97k |
 | default (x86_64+SIMD) | 4492.43k | 15205.72k | 38572.12k | 62451.71k | 76150.10k | 77316.10k |
-
-
+---
 * **Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz** | gcc version 8.3.1 20190311 (ALT Sisyphus 8.3.1-alt3)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
