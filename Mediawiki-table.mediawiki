@@ -1,3 +1,5 @@
+https://www.mediawiki.org/wiki/Help:Tables
+
 {|
 |Lorem ipsum dolor sit amet, 
 consetetur sadipscing elitr, 
