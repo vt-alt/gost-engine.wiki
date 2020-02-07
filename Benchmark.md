@@ -9,7 +9,7 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 | CFLAGS='-m32' (32-bit) | 1384.62k | 4540.25k | 10463.83k | 16137.90k | 19032.75k | 19283.97k |
 | CFLAGS='-m32 -march=pentium4' (32-bit+SIMD) | 1597.26k |    5245.21k |   12707.07k |   19215.36k |   22593.54k |  22877.53k |
 | CFLAGS='-mno-sse2' (x86_64+ref) | 4371.05k | 14894.81k | 35036.76k | 58416.47k | 71532.54k | 72602.97k |
-| default (x86_64+SIMD) | 4492.43k | 15205.72k | 38572.12k | 62451.71k | 76150.10k | 77316.10k |
+| (x86_64+SIMD) | 4492.43k | 15205.72k | 38572.12k | 62451.71k | 76150.10k | 77316.10k |
 ---
 
 * **Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz** | gcc version 8.3.1 20190311 (ALT Sisyphus 8.3.1-alt3)
@@ -17,7 +17,7 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | CFLAGS='-mno-sse2' (x86_64+ref) | 7269.85k | 24854.91k | 61563.48k | 97622.70k | 118467.24k | 120356.86k |
-| default (x86_64+SIMD) | 7852.84k | 26992.17k | 67418.20k | 107479.72k | 130200.92k | 132377.26k |
+| (x86_64+SIMD) | 7852.84k | 26992.17k | 67418.20k | 107479.72k | 130200.92k | 132377.26k |
 
 ---
 * **Hisilicon Kunpeng 920-4826 @ 2600 MHz** | gcc version 8.3.1 20190507 (ALT p9 8.3.1-alt5)
@@ -25,6 +25,13 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | (aarch64) | 4948.95k | 15608.04k | 38470.74k | 60803.75k | 73222.83k | 74323.29k |
+
+---
+* **Cavium ThunderX 88XX @ 1800 MHz** | gcc version 9.2.1 20200123 (ALT Sisyphus 9.2.1-alt3)
+
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-|-|-|-|-|-|
+| -march=armv8-a (aarch64) | 1346.34k | 4313.71k | 10786.39k | 17237.67k | 20840.45k | 21124.44k |
 
 
 
