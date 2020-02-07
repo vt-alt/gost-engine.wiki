@@ -19,3 +19,40 @@ https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#tables
 ^|8
 |9 2+>|10
 |===
+
+
+[cols="2,2,5a"]
+|===
+|Firefox
+|Browser
+|Mozilla Firefox is an open-source web browser.
+
+It's designed for:
+
+* standards compliance
+* performance
+* portability
+
+https://www.mozilla.org/en-US/firefox/new[Get Firefox]!
+|===
+
+
+[cols="1,1,2", options="header"] 
+.Applications
+|===
+|Name
+|Category
+|Description
+
+|Firefox
+|Browser
+|Mozilla Firefox is an open-source web browser.
+It's designed for standards compliance,
+performance, portability.
+
+|Arquillian
+|Testing
+|An innovative and highly extensible testing platform.
+Empowers developers to easily create real, automated tests.
+|===
+
