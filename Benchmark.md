@@ -19,7 +19,9 @@ https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d658576
 | CFLAGS='-mno-sse2' (x86_64+ref) | 7269.85k | 24854.91k | 61563.48k | 97622.70k | 118467.24k | 120356.86k |
 | default (x86_64+SIMD) | 7852.84k | 26992.17k | 67418.20k | 107479.72k | 130200.92k | 132377.26k |
 
+---
 * **Hisilicon Kunpeng 920-4826 @ 2600 MHz** | gcc version 8.3.1 20190507 (ALT p9 8.3.1-alt5)
+
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | (aarch64) | 4948.95k | 15608.04k | 38470.74k | 60803.75k | 73222.83k | 74323.29k |
