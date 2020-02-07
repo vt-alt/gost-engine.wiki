@@ -3,6 +3,7 @@
 | Peter |  1234 |  17 |
 | Anna  |  4321 |  25 |
 
+
 | N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+-----+-----+-----+---------+------------|
 | / |  <  |     |  >  |       < |          > |
@@ -16,14 +17,17 @@ It is also sufficient to just insert the column group starters after every verti
 | N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+-----+-----+-----+---------+------------|
 
+
 https://orgmode.org/worg/org-tutorials/tables.html
 
 | A | B | C |
 | 1 | 2 | 3 |
 | a | b | c |
 
+
 | <10>             | <15>                        |
 | A very wide cell | Another very very wide cell |
+
 
 |   |  N | N^2 | N^3 | N^4 | sqrt(n) | sqrt[4](N) |
 |---+----+-----+-----+-----+---------+------------|
