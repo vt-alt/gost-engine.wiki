@@ -66,3 +66,78 @@ dolor sit amet.
 |1.00
 |}
 
+{| class="wikitable" style="width: 85%;"
+| colspan="2" | This column width is 85% of the screen width
+|-
+| style="width: 30%"| '''This column is 30% counted from 85% of the screen width'''
+| style="width: 70%"| '''This column is 70% counted from 85% of the screen width'''
+|}
+
+
+{| class="wikitable"
+|-
+! scope="col"| Item
+! scope="col"| Quantity
+! scope="col"| Price
+|-
+! scope="row"| Bread
+| 0.3 kg
+| $0.65
+|-
+! scope="row"| Butter
+| 0.125 kg
+| $1.25
+|-
+! scope="row" colspan="2"| Total
+| $1.90
+|}
+
+{| class="wikitable" style="margin-left: auto; margin-right: 0px;"
+| Orange
+| Apple
+|-
+| Bread
+| Pie
+|-
+| Butter
+| Ice cream 
+|}
+
+{| class="wikitable" style="float:right; margin-left: 10px;"
+| Orange
+| Apple
+|-
+| Bread
+| Pie
+|-
+| Butter
+| Ice cream 
+|}
+
+Lorem ipsum dolor sit amet, consectetuer adipiscing 
+elit, sed diam nonummy nibh euismod tincidunt ut 
+laoreet dolore magna aliquam erat volutpat. Ut wisi 
+enim ad minim veniam, quis nostrud exerci tation 
+ullamcorper suscipit lobortis nisl ut aliquip ex ea 
+commodo consequat. Duis autem vel eum iriure dolor 
+in hendrerit in vulputate velit esse molestie consequat, 
+vel illum dolore eu feugiat nulla facilisis at vero 
+eros et accumsan et iusto odio dignissim qui blandit 
+praesent luptatum zzril delenit augue duis dolore te 
+feugait nulla facilisi.
+
+{| class="wikitable"
+|- style="vertical-align:top;"
+| style="height:100px; width:100px; text-align:left;" | A
+| style="height:100px; width:100px; text-align:center;" | B
+| style="height:100px; width:100px; text-align:right;" | C
+|- style="vertical-align:middle;"
+| style="height:100px; width:100px; text-align:left;" | D
+| style="height:100px; width:100px; text-align:center;" | E
+| style="height:100px; width:100px; text-align:right;" | F
+|- style="vertical-align:bottom;"
+| style="height:100px; width:100px; text-align:left;" | G
+| style="height:100px; width:100px; text-align:center;" | H
+| style="height:100px; width:100px; text-align:right;" | I
+|}
+
