@@ -3,6 +3,7 @@ Commit, cpu name with frequency, build options.
 
 * https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323
   * Intel(R) Xeon(R) CPU E5630  @ 2.53GHz 
+    * gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-| -|-| -|-|-|
