@@ -1,0 +1,6 @@
+https://en.wikipedia.org/wiki/Creole_(markup)
+
+|=  |= table |= header |
+| a | table  | row     |
+| b | table  | row     |
+
