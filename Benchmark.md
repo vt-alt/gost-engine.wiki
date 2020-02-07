@@ -1,6 +1,6 @@
 ## Benchmark generated using `openssl speed -evp streebog256`
 
-https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323
+Тесты выполнены для коммита [4d72cb81](https://github.com/gost-engine/engine/commit/4d72cb81e2ea7dac866ed3b7e933d6585762b323).
 
 * **Intel(R) Xeon(R) CPU E5630  @ 2.53GHz** | gcc version 6.3.0 20170516 (Debian 6.3.0-18+deb9u1)
 
