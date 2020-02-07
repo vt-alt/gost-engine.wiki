@@ -49,7 +49,7 @@
 | -march=elbrus-v4 (ref) | 2423.90k | 8474.15k | 24303.10k | 45436.93k | 60874.75k | 62587.98k |
 
 ---
-* **Intel Itanium Madison A1 (2004) @ 1600 MHz** | gcc version 4.6.3 (Debian 4.6.3-14)
+* **Intel® Itanium® 2 Processor @ 1.60 GHz** (2004) | gcc version 4.6.3 (Debian 4.6.3-14)
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
