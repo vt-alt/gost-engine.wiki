@@ -5,3 +5,11 @@ Welcome to the gost-engine wiki!
 | test te  \  
  st | 2 |
 | test| 2 | 3 | 4 |
+
+<table>
+<tr>
+<td>
+Hi
+</td>
+</tr>
+</table>
