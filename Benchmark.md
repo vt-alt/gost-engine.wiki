@@ -61,3 +61,10 @@
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | -march=rv64gc (riscv64) | 365.22k | 1131.46k | 2696.16k | 4127.98k | 4860.77k | 4915.20k |
+
+---
+* **UltraSparc T5 (Niagara5) @ 3.6 GHz** | gcc version 9.2.1 20200203 (Debian 9.2.1-28)
+
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-|-|-|-|-|-|
+| -mcpu=niagara4 (sparc64) | 2336.91k | 7326.27k | 17648.04k | 27575.30k | 32890.88k | 33346.90k |
