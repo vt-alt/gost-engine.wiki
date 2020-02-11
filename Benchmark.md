@@ -45,7 +45,7 @@
 
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
-| -march=armv8-a+crc | 2080.27k | 6884.43k | 16368.04k | 25225.22k | 30263.98k | 30550.70k |
+| -march=armv8-a+crc (aarch64) | 2080.27k | 6884.43k | 16368.04k | 25225.22k | 30263.98k | 30550.70k |
 
 ---
 * **POWER8E @ 4.322 GHz** | gcc version 9.2.1 20190827 (ALT Sisyphus 9.2.1-alt2)
