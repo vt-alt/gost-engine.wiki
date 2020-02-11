@@ -34,13 +34,15 @@
 | -march=armv8-a (aarch64) | 1346.34k | 4313.71k | 10786.39k | 17237.67k | 20840.45k | 21124.44k |
 
 ---
-* (Raspberry Pi 3) **Cortex-A53 @ ?MHz** | gcc version 8.3.1 20190507 (ALT p9 8.3.1-alt5)
+* (Raspberry Pi 3) **Cortex-A53 @ 1.2 GHz** | gcc version 8.3.1 20190507 (ALT p9 8.3.1-alt5)
+
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | -march=armv8-a+crc (aarch64) | 571.09k | 1775.83k | 4233.39k | 6522.20k | 7730.52k | 7809.71k |
 
 ---
-* (Raspberry Pi 4) **Cortex-A72 @ 1500 MHz** | gcc version 9.2.1 20200123 (ALT Sisyphus 9.2.1-alt3)
+* (Raspberry Pi 4) **Cortex-A72 @ 1.5 GHz** | gcc version 9.2.1 20200123 (ALT Sisyphus 9.2.1-alt3)
+
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | -march=armv8-a+crc | 2080.27k | 6884.43k | 16368.04k | 25225.22k | 30263.98k | 30550.70k |
