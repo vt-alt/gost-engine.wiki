@@ -82,3 +82,11 @@
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | -mcpu=niagara4 (sparc64) | 2336.91k | 7326.27k | 17648.04k | 27575.30k | 32890.88k | 33346.90k |
+
+---
+* **Loongson-3A R3 (Loongson-3A3000) @ 1450MHz** | gcc version 8.3.1 20190507 (ALT p9_mipsel 8.3.1-alt5.0.mips1)
+
+|type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
+|-|-|-|-|-|-|-|
+| -march=mips32r2 -mtune=mips1 (default) | 376.01k | 1148.84k | 2690.30k | 4048.55k | 4745.90k | 4805.97k |
+| -mfp32 -march=native (-march=mips1 -mtune=mips1) | 552.27k | 1701.48k | 4029.18k | 6128.30k | 7225.34k | 7318.19k |
