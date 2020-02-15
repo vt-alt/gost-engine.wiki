@@ -89,4 +89,5 @@
 |type| 16 bytes| 64 bytes| 256 bytes| 1024 bytes| 8192 bytes| 16384 bytes|
 |-|-|-|-|-|-|-|
 | -march=mips32r2 (default) | 376.01k | 1148.84k | 2690.30k | 4048.55k | 4745.90k | 4805.97k |
+| -march=loongson3a | 500.43k | 1536.73k | 3627.61k | 5496.15k | 6471.68k | 6553.60k |
 | -march=mips1 (-march=native) | 552.27k | 1701.48k | 4029.18k | 6128.30k | 7225.34k | 7318.19k |
